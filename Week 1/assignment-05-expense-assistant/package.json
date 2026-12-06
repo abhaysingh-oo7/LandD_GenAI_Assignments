@@ -1,0 +1,18 @@
+{
+  "name": "ai-smart-expense-assistant",
+  "version": "1.0.0",
+  "description": "Assignment 05: AI Smart Expense Assistant with deterministic tools and multi-tool orchestration",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.0.0",
+    "@langchain/google": "^0.2.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "langchain": "^1.0.0",
+    "zod": "^3.24.2"
+  }
+}

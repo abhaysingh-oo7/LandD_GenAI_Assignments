@@ -1,0 +1,17 @@
+{
+  "name": "ai-interview-feedback-system",
+  "version": "1.0.0",
+  "description": "Assignment 02: AI Interview Feedback System using LangChain and Express",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.0.0",
+    "@langchain/google": "^0.2.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "langchain": "^1.0.0"
+  }
+}
